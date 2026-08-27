@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/FirstFragment">
+
+    <fragment
+        android:id="@+id/FirstFragment"
+        android:name="com.example.a3_1_mod2_c1.FirstFragment"
+        android:label="@string/chat_title" />
+
+    <fragment
+        android:id="@+id/SecondFragment"
+        android:name="com.example.a3_1_mod2_c1.SecondFragment"
+        android:label="@string/support_topics_title" />
+
+</navigation>

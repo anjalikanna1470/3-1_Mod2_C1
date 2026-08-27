@@ -1,0 +1,28 @@
+# Android Studio
+.idea/
+.gradle/
+local.properties
+
+# Build files
+build/
+*/build/
+
+# APK files
+*.apk
+*.aab
+
+# Kotlin
+*.class
+
+# Backend
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+backend/*.pyc
+
+# Environment / API keys
+backend/.env
+
+# OS
+.DS_Store
+Thumbs.db
